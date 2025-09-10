@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Quiz dos Escudos</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="client.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>🏆 Quiz dos Escudos de Futebol</h1>
+    <p>Acerte o time pelo escudo! ⏳ <span id="timer">--</span>s</p>
+  </header>
+
+  <main>
+    <section id="jogo">
+      <div id="container">
+        <img id="escudo" src="" alt="Escudo aparecerá aqui">
+      </div>
+
+      <div id="respostaArea">
+        <input type="text" id="resposta" placeholder="Digite o nome do time">
+        <button id="enviar">Enviar</button>
+        <p id="feedback"></p>
+      </div>
+    </section>
+
+    <aside id="rankingArea">
+      <h2>Ranking</h2>
+      <ul id="ranking"></ul>
+    </aside>
+  </main>
+</body>
+</html>

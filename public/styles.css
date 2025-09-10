@@ -1,0 +1,82 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    color: #333;
+  }
+  
+  header {
+    text-align: center;
+    padding: 20px;
+    background: #111a2b;
+    color: #fff;
+  }
+  
+  main {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+  }
+  
+  #jogo {
+    flex: 3;
+    text-align: center;
+  }
+  
+  #rankingArea {
+    flex: 1;
+    background: #fff;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0px 2px 6px rgba(0,0,0,0.2);
+    max-width: 250px;
+  }
+  
+  #container {
+    margin: 20px 0;
+  }
+  
+  #escudo {
+    max-width: 60%;
+    max-height: 300px;
+    border: 3px solid #333;
+    border-radius: 15px;
+    box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.3);
+  }
+  
+  #respostaArea {
+    margin: 20px;
+  }
+  
+  #resposta {
+    padding: 8px;
+    width: 250px;
+    font-size: 16px;
+  }
+  
+  #enviar {
+    padding: 8px 16px;
+    font-size: 16px;
+    margin-left: 10px;
+    cursor: pointer;
+  }
+  
+  #feedback {
+    margin-top: 15px;
+    font-weight: bold;
+    font-size: 18px;
+  }
+  
+  #feedback.ok { color: green; }
+  #feedback.err { color: red; }
+  
+  #ranking {
+    list-style: none;
+    padding: 0;
+  }
+  
+  #ranking li {
+    padding: 6px 0;
+    border-bottom: 1px solid #ddd;
+  }
+  
